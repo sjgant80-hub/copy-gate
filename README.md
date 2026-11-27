@@ -96,3 +96,5 @@ for the Agensi skill marketplace. CI builds the same ZIP on every push and print
   empty folder, the way Agensi runs it, against the expected outputs in `examples/`.
 - **Mutation gate:** witness v0.6 checks every single-operator mutant of `kernel.mjs`; the receipt is
   `receipts/witness.json`, re-checked by CI on every push: https://github.com/sjgant80-hub/copy-gate/actions/workflows/ci.yml
+
+Powered by the Konomi architecture, created by Thomas Frumkin.

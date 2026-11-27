@@ -8,9 +8,6 @@
   "engines": {
     "node": ">=20"
   },
-  "agensi": {
-    "creditPending": true
-  },
   "scripts": {
     "build": "node build.mjs",
     "test": "node --test kernel.test.mjs skill.test.mjs",
